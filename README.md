@@ -24,3 +24,14 @@ Build a modern AI-powered front-end application while following professional sof
 ## Status
 
 🚧 Project setup in progress.
+
+## Repository Structure
+
+This repository will contain all work related to my FlyRank Front-end AI Engineering capstone project.
+
+## Development Workflow
+
+- AI-assisted development using Cursor
+- Version control with Git and GitHub
+- Conventional Commits for commit history
+- Continuous documentation throughout development
